@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "cosmeticsmod",
+    "name": "Cosmetics Mod",
+    "description": "Client-side cosmetics (wings, cloaks, companions, accessories) with an in-game menu. Press K.",
+    "version": "2.0",
+    "mcversion": "1.8.9",
+    "authorList": ["You"]
+  }
+]
